@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<you>/platform-lab-gitops.git
+    repoURL: https://github.com/saikrishnaneeli98/platform-lab-gitops
     targetRevision: main
     path: apps/nginx-demo
   destination:
